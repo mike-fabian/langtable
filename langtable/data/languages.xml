@@ -21809,6 +21809,7 @@
       <script><scriptId>Latn</scriptId><rank>1000</rank></script>
     </scripts>
     <locales>
+      <locale><localeId>hrx_BR.UTF-8</localeId><rank>1000</rank></locale>
     </locales>
     <territories>
       <territory><territoryId>BR</territoryId><rank>1000</rank></territory>
