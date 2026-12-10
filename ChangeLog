@@ -1,3 +1,10 @@
+2026-12-10  Mike FABIAN  <mfabian@redhat.com>
+
+	* Add hrx_BR, bua_RU.UTF-8
+	* Remove ber_{DZ,MA}.UTF-8
+	* Add more translations from CLDR
+	* Get translation changes from CLDR
+
 2026-06-03  Mike FABIAN  <mfabian@redhat.com>
 
 	* langtable.py: Fix deprecation warning: `langtable.py:2652: UserWarning: pkg_resources is deprecated as an API`
