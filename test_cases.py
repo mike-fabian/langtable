@@ -1591,7 +1591,7 @@ def dummy():
     >>> print(language_name(languageId="id_ID.utf8")) # doctest: +NORMALIZE_WHITESPACE
     Indonesia (Indonesia)
     >>> print(language_name(languageId="ig_NG.utf8")) # doctest: +NORMALIZE_WHITESPACE
-    Igbo (Naịjịrịa)
+    Asụsụ Igbo (Naịjịrịa)
     >>> print(language_name(languageId="ik_CA.utf8")) # doctest: +NORMALIZE_WHITESPACE
     Iñupiatun (Kanada)
     >>> print(language_name(languageId="is_IS.utf8")) # doctest: +NORMALIZE_WHITESPACE
