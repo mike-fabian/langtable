@@ -7911,6 +7911,7 @@
       <script><scriptId>Latn</scriptId><rank>100</rank></script>
     </scripts>
     <locales>
+      <locale><localeId>bua_RU.UTF-8</localeId><rank>1000</rank></locale>
     </locales>
     <territories>
       <territory><territoryId>RU</territoryId><rank>1000</rank></territory>
