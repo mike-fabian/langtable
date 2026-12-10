@@ -17182,7 +17182,6 @@
     </scripts>
     <locales>
       <locale><localeId>ar_DZ.UTF-8</localeId><rank>900</rank></locale>
-      <locale><localeId>ber_DZ.UTF-8</localeId><rank>100</rank></locale>
       <locale><localeId>kab_DZ.UTF-8</localeId><rank>10</rank></locale>
     </locales>
     <languages>
@@ -37237,7 +37236,6 @@
     </scripts>
     <locales>
       <locale><localeId>ar_MA.UTF-8</localeId><rank>900</rank></locale>
-      <locale><localeId>ber_MA.UTF-8</localeId><rank>90</rank></locale>
       <locale><localeId>rif_MA.UTF-8</localeId><rank>10</rank></locale>
       <locale><localeId>zgh_MA.UTF-8</localeId><rank>5</rank></locale>
     </locales>

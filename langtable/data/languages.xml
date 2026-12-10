@@ -4779,8 +4779,6 @@
       <script><scriptId>Tfng</scriptId><rank>100</rank></script>
     </scripts>
     <locales>
-      <locale><localeId>ber_MA.UTF-8</localeId><rank>600</rank></locale>
-      <locale><localeId>ber_DZ.UTF-8</localeId><rank>400</rank></locale>
     </locales>
     <territories>
       <territory><territoryId>MA</territoryId><rank>600</rank></territory>
